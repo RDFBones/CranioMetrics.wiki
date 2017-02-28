@@ -58,7 +58,7 @@ FORDISC help file: http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Hel
 Kästner, M., Ortolf, S., Rüdell, A., Möller, D., & Wittwer-Backofen, U. (2011). The Alexander Ecker Collection in Freiburg. Documenta Archaeobiologiae, 8, 275-284.
 
 ## Wiki index
-The structure of the FrCranMetr ontology is based on the concept of RDFBones extensions first elaborated in FrSexEst. Thus, this wiki is shorter than the [FrSexEst wiki](https://github.com/RDFBones/FrSexEst/wiki) and focuses more on the anthropolical workflow. Readers interested in developing their own extension should rather have a look at the [FrSexEst wiki](https://github.com/RDFBones/FrSexEst/wiki) which discusses some technical as well as philosophical/ontological issues related to extension writing.
+The structure of the FrCranMetr ontology is based on the concept of RDFBones extensions first elaborated in FrSexEst. Thus, this wiki is shorter than the [FrSexEst wiki](https://github.com/RDFBones/FrSexEst/wiki) and focuses more on the anthropological workflow. Readers interested in developing their own extension should rather have a look at the [FrSexEst wiki](https://github.com/RDFBones/FrSexEst/wiki) which discusses some technical as well as philosophical/ontological issues related to extension writing.
 * General structure of FrCranMetr
 * Investigation planning
 * Study design execution
