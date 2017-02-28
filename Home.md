@@ -1,6 +1,9 @@
 # Extension "FrCranMetr" for RDFBones-O
 This is an RDFBones extension for craniometrics, specifically for the bony part of the human head, i. e. the skull. The landmark-based cranial and mandibular measurements of FrCranMetr are according to Burns 2007. However, the extension was named "FrCranMetr" for two reasons. First, the abbreviation should be consistent with all the other extensions developed for RDFBones. Second, table 3.3 of Burns 2007 was used at the department of Biological Anthropolgy Freiburg to record a subset of craniometric measurements for skulls from the Alexander Ecker Collection in Freiburg in order to deal with repatriation claims. For further information on the Alexander Ecker Collection cf. Kästner et al. 2011.
+
 Since the set of measurements is congruent with [FORDISC](https://fac.utk.edu/fordisc-3-1-personal-computer-forensic-discriminant-functions/), the data sets generated in FrCranMetr investigations can be further used for ancestry or sex estimation with [FORDISC](https://fac.utk.edu/fordisc-3-1-personal-computer-forensic-discriminant-functions/).
+
+Furthermore, FrCranMetr is enriched with detailed information on the landmarks used. In the obo-version of the FMA, cranial and mandibular landmarks are subclasses of 'Anatomical points of skull'. These classes were integrated in FrCranMetr and the landmark definitions from Burns 2007 were added as descriptions to the relevant classes. Thus, FrCranMetr is more than just a spraedsheet for data entry: FrCranMetr documents the whole investigation process and contributes to transparency and repeatability. 
 
 ## Anthropological background
 FrCranMetr comprises the following 36 measurements (cf. Burns 2007, table 3.3), which are regarded as assays in the framework of RDFBones:
@@ -46,7 +49,6 @@ FrCranMetr comprises the following 36 measurements (cf. Burns 2007, table 3.3), 
 * MAN (mandible angle)
 
 The abbreviations for the mandibular measurements are taken from the [FORDISC help file](http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Help.pdf). Interestingly, in the [FORDISC help file](http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Help.pdf), ZMB is just listed as one of Howell's original measurements. However, it was included in FrCranMetr so that table 3.3 from Burns 2007 is fully represented.
-Furthermore, FrCranMetr is enriched with detailed information on the landmarks used. In the obo-version of the FMA, cranial and mandibular landmarks are subclasses of 'Anatomical points of skull'. These classes were integrated in FrCraMetr and the landmark definitions from Burns 2007 were added as descriptions to the relevant classes. Thus, FrCranMetr is more than just a spraedsheet for data entry: FrCranMetr documents the whole investigation process and contributes to transparency and repeatability. 
 
 ## References
 Burns, K. R. (2015). Forensic anthropology training manual. Pearson Education.
@@ -56,8 +58,9 @@ FORDISC help file: http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Hel
 Kästner, M., Ortolf, S., Rüdell, A., Möller, D., & Wittwer-Backofen, U. (2011). The Alexander Ecker Collection in Freiburg. Documenta Archaeobiologiae, 8, 275-284.
 
 ## Wiki index
-The structure of the FrCranMetr ontology is based on the concept of RDFBones extensions first elaborated in FrSexEst. Thus, this wiki is shorter than the FrSexEst wiki and focuses more on the anthropolical workflow. Readers interested in developing their own extension should rather have a look at the FrSexEst wiki which discusses some technical as well as philosophical/ontological issues.
+The structure of the FrCranMetr ontology is based on the concept of RDFBones extensions first elaborated in FrSexEst. Thus, this wiki is shorter than the [FrSexEst wiki](https://github.com/RDFBones/FrSexEst/wiki) and focuses more on the anthropolical workflow. Readers interested in developing their own extension should rather have a look at the [FrSexEst wiki](https://github.com/RDFBones/FrSexEst/wiki) which discusses some technical as well as philosophical/ontological issues related to extension writing.
 * General structure of FrCranMetr
 * Investigation planning
 * Study design execution
-The network graphs shown in this wiki follow the key to symbols in network graphs defined in the RDFBones-O wiki.
+
+The network graphs shown in this wiki follow the [key to symbols in network graphs](https://github.com/RDFBones/RDFBones-O/wiki/Network-graph-legend) defined in the RDFBones-O wiki.
