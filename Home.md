@@ -3,7 +3,7 @@ This is an RDFBones extension for craniometrics, specifically for the bony part 
 
 Since the set of measurements is congruent with [FORDISC](https://fac.utk.edu/fordisc-3-1-personal-computer-forensic-discriminant-functions/), the data sets generated in FrCranMetr investigations can be further used for ancestry or sex estimation with [FORDISC](https://fac.utk.edu/fordisc-3-1-personal-computer-forensic-discriminant-functions/).
 
-Furthermore, FrCranMetr is enriched with detailed information on the landmarks used. In the obo-version of the FMA, cranial and mandibular landmarks are subclasses of 'Anatomical points of skull'. These classes were integrated in FrCranMetr and the landmark definitions from Burns 2007 were added as descriptions to the relevant classes. Thus, FrCranMetr is more than just a spraedsheet for data entry: FrCranMetr documents the whole investigation process and contributes to transparency and repeatability. 
+Furthermore, FrCranMetr is enriched with detailed information on the landmarks used. In the [OBO-version of the FMA](http://www.obofoundry.org/ontology/fma.html), cranial and mandibular landmarks are subclasses of 'Anatomical points of skull'. These classes were integrated in FrCranMetr and the landmark definitions from Burns 2007 were added as descriptions to the relevant classes. Thus, FrCranMetr is more than just a spraedsheet for data entry: FrCranMetr documents the whole investigation process and contributes to transparency and repeatability. 
 
 ## Anthropological background
 FrCranMetr comprises the following 36 measurements (cf. Burns 2007, table 3.3), which are regarded as assays in the framework of RDFBones:
