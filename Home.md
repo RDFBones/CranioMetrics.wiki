@@ -1,9 +1,10 @@
 # Extension "FrCranMetr" for RDFBones-O
-This is an RDFBones extension for craniometrics, specifically for the bony part of the human head, i. e. the skull. The landmark-based cranial and mandibular measurements of FrCranMetr are according to Burns 2007. However, the extension was named "FrCranMetr" for two reasons. First, the abbreviation should be consistent with all the other extensions developed for RDFBones. Second, table 3.3 of Burns 2007 was used at the department of Biological Anthropolgy Freiburg to record a subset of craniometric measurements for skulls from the Alexander Ecker Collection in Freiburg in order to deal with repatriation claims.  
+This is an RDFBones extension for craniometrics, specifically for the bony part of the human head, i. e. the skull. The landmark-based cranial and mandibular measurements of FrCranMetr are according to Burns 2007. However, the extension was named "FrCranMetr" for two reasons. First, the abbreviation should be consistent with all the other extensions developed for RDFBones. Second, table 3.3 of Burns 2007 was used at the department of Biological Anthropolgy Freiburg to record a subset of craniometric measurements for skulls from the Alexander Ecker Collection in Freiburg in order to deal with repatriation claims. For further information on the Alexander Ecker Collection cf. Kästner et al. 2011.
 Since the set of measurements is congruent with [FORDISC](https://fac.utk.edu/fordisc-3-1-personal-computer-forensic-discriminant-functions/), the data sets generated in FrCranMetr investigations can be further used for ancestry or sex estimation with [FORDISC](https://fac.utk.edu/fordisc-3-1-personal-computer-forensic-discriminant-functions/).
 
 ## Anthropological background
-FrCranMetr comprises the following 36 measurements (cf. Burns 2007, table 3.3):
+FrCranMetr comprises the following 36 measurements (cf. Burns 2007, table 3.3), which are regarded as assays in the framework of RDFBones:
+
 ### Cranial measurements:
 * GOL (maximum cranial length)
 * XCB (maximum cranial breadth)
@@ -44,4 +45,11 @@ FrCranMetr comprises the following 36 measurements (cf. Burns 2007, table 3.3):
 * MLN (mandible length)
 * MAN (mandible angle)
 
-The abbreviations for the mandibular measurements are taken from the [FORDISC help file](http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Help.pdf). Interestingly, in the [FORDISC help file](http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Help.pdf), ZMB is just listed as one of Howell's original measurements. However, it was included in FrCranMetr so that table 3.3 from Burns 2007 is fully represented. 
+The abbreviations for the mandibular measurements are taken from the [FORDISC help file](http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Help.pdf). Interestingly, in the [FORDISC help file](http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Help.pdf), ZMB is just listed as one of Howell's original measurements. However, it was included in FrCranMetr so that table 3.3 from Burns 2007 is fully represented.
+
+## References
+Burns, K. R. (2015). Forensic anthropology training manual. Pearson Education.
+FORDISC help file: http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Help.pdf, accessed on the 28th of February 2017
+Kästner, M., Ortolf, S., Rüdell, A., Möller, D., & Wittwer-Backofen, U. (2011). The Alexander Ecker Collection in Freiburg. Documenta Archaeobiologiae, 8, 275-284.
+
+## Wiki index
