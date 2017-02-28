@@ -49,7 +49,14 @@ The abbreviations for the mandibular measurements are taken from the [FORDISC he
 
 ## References
 Burns, K. R. (2015). Forensic anthropology training manual. Pearson Education.
+
 FORDISC help file: http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Help.pdf, accessed on the 28th of February 2017
+
 Kästner, M., Ortolf, S., Rüdell, A., Möller, D., & Wittwer-Backofen, U. (2011). The Alexander Ecker Collection in Freiburg. Documenta Archaeobiologiae, 8, 275-284.
 
 ## Wiki index
+The structure of the FrCranMetr ontology is based on the concept of RDFBones extensions first elaborated in FrSexEst. Thus, this wiki is shorter than the FrSexEst wiki and focuses more on the anthropolical workflow. Readers interested in developing their own extension should rather have a look at the FrSexEst wiki which discusses some technical as well as philosophical/ontological issues.
+* General structure of FrCranMetr
+* Investigation planning
+* Study design execution
+The network graphs shown in this wiki follow the key to symbols in network graphs defined in the RDFBones-O wiki.
