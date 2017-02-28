@@ -3,7 +3,8 @@ This is an RDFBones extension for craniometrics, specifically for the bony part 
 Since the set of measurements is congruent with [FORDISC](https://fac.utk.edu/fordisc-3-1-personal-computer-forensic-discriminant-functions/), the data sets generated in FrCranMetr investigations can be further used for ancestry or sex estimation with [FORDISC](https://fac.utk.edu/fordisc-3-1-personal-computer-forensic-discriminant-functions/).
 
 ## Anthropological background
-FrCranMetr comprises the following 36 measurements:
+FrCranMetr comprises the following 36 measurements (cf. Burns 2007, table 3.3):
+### Cranial measurements:
 * GOL (maximum cranial length)
 * XCB (maximum cranial breadth)
 * ZYB (bizygomatic breadth)
@@ -27,3 +28,19 @@ FrCranMetr comprises the following 36 measurements:
 * OCC (occipital chord)
 * FOL (foramen magnum length)
 * FOB (foramen magnum breadth)
+* MDH (mastoid length)
+* ASB (biasterion breadth)
+* ZMB (zygomaxillary breadth)
+* MOW (mid-orbital width)
+### Mandibular measurements:
+* GNI (chin heigth)
+* HMF (body height at mental foramen)
+* TMF (body thickness at mental foramen)
+* CDL (bicondylar breadth)
+* GOG (bigonial breadth)
+* WRB (minimum ramus breadth)
+* XRH (maximum ramus height)
+* MLN (mandible length)
+* MAN (mandible angle)
+
+The abbreviations for the mandibular measurements are taken from the [FORDISC help file](http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Help.pdf).
