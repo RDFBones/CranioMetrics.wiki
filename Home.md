@@ -32,6 +32,7 @@ FrCranMetr comprises the following 36 measurements (cf. Burns 2007, table 3.3):
 * ASB (biasterion breadth)
 * ZMB (zygomaxillary breadth)
 * MOW (mid-orbital width)
+
 ### Mandibular measurements:
 * GNI (chin heigth)
 * HMF (body height at mental foramen)
@@ -43,4 +44,4 @@ FrCranMetr comprises the following 36 measurements (cf. Burns 2007, table 3.3):
 * MLN (mandible length)
 * MAN (mandible angle)
 
-The abbreviations for the mandibular measurements are taken from the [FORDISC help file](http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Help.pdf).
+The abbreviations for the mandibular measurements are taken from the [FORDISC help file](http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Help.pdf). Interestingly, in the [FORDISC help file](http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Help.pdf), ZMB is just listed as one of Howell's original measurements. However, it was included in FrCranMetr so that table 3.3 from Burns 2007 is fully represented. 
