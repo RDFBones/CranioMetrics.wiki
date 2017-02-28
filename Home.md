@@ -46,6 +46,7 @@ FrCranMetr comprises the following 36 measurements (cf. Burns 2007, table 3.3), 
 * MAN (mandible angle)
 
 The abbreviations for the mandibular measurements are taken from the [FORDISC help file](http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Help.pdf). Interestingly, in the [FORDISC help file](http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Help.pdf), ZMB is just listed as one of Howell's original measurements. However, it was included in FrCranMetr so that table 3.3 from Burns 2007 is fully represented.
+Furthermore, FrCranMetr is enriched with detailed information on the landmarks used. In the obo-version of the FMA, cranial and mandibular landmarks are subclasses of 'Anatomical points of skull'. These classes were integrated in FrCraMetr and the landmark definitions from Burns 2007 were added as descriptions to the relevant classes. Thus, FrCranMetr is more than just a spraedsheet for data entry: FrCranMetr documents the whole investigation process and contributes to transparency and repeatability. 
 
 ## References
 Burns, K. R. (2015). Forensic anthropology training manual. Pearson Education.
