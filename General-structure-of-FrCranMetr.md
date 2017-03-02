@@ -1,14 +1,13 @@
 Carrying out measurements on human skulls is regarded as an [investigation](https://github.com/RDFBones/RDFBones-O/wiki/Investigations) in the framework of RDFBones because the measurements are carried out to obtain a clearly defined output, i. e. skull measurements. Each instance of Investigation.FrCranMetr corresponds to the craniometric examination of a single human skull. If a research project aims at analysing the craniometric data of n skulls, the project comprises n investigations.
 
-
-[[/Graphs_FrCranMetr/GeneralStructure.jpg]]
-
 Each FrCranMetr investigation has four sub-processes:
 
 * [Investigation planning](https://github.com/RDFBones/CranioMetrics/wiki/Investigation-Planning)
 * [Investigation execution](https://github.com/RDFBones/CranioMetrics/wiki/Study-design-execution) (known as study design execution)
 * [Drawing a conclusion](https://github.com/RDFBones/CranioMetrics/wiki/Conclusion)
 * Documenting
+
+[[/Graphs_FrCranMetr/GeneralStructure.jpg]]
 
 A FrCranMetr investigation always starts with the planning phase. In this phase, researchers agree to carry out a FrCranMetr investigation on a human skull. They specify why this skull  research plan based on the general study design for FrCranMetr. For further information see [investigation planning](https://github.com/RDFBones/CranioMetrics/wiki/Investigation-planning).
 
