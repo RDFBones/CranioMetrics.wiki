@@ -63,7 +63,8 @@ The structure of the FrCranMetr ontology is based on the concept of RDFBones ext
 * [Investigation planning](https://github.com/RDFBones/CranioMetrics/wiki/Investigation-planning)
      - [Study design](https://github.com/RDFBones/CranioMetrics/wiki/Study-design)
 * [Study design execution](https://github.com/RDFBones/CranioMetrics/wiki/Study-design-execution)
-     - [Specimen collection]
-     - [Data collection]
+     - [Specimen collection](https://github.com/RDFBones/CranioMetrics/wiki/Specimen-collection)
+     - [Data collection](https://github.com/RDFBones/CranioMetrics/wiki/Data-collection)
+* [Conclusion](https://github.com/RDFBones/CranioMetrics/wiki/Conclusion)
 
 The network graphs shown in this wiki follow the [key to symbols in network graphs](https://github.com/RDFBones/RDFBones-O/wiki/Network-graph-legend) defined in the RDFBones-O wiki.
