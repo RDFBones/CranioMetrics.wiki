@@ -1,3 +1,5 @@
+[[/Graphs_FrCranMetr/Planning.jpg]]
+
 The planning phase is the first sub-process of FrCranMetr. It starts with an instance of Planning.FrCranMetr which may relate to reports, minutes or other kinds of documents. Generally, it is used to document all activities and preparations which were undertaken before a FrCranMetr investigation is executed.
 
 The output of Planning.FrCranMetr is always the StudyDesign.FrCranMetr. The study design is characteristic for this type of investigation and contains further information on what kind of data are collected, which skeletal material is required and how it is selected as well as specifications of the data collection procedures. See [study design] for further information.
