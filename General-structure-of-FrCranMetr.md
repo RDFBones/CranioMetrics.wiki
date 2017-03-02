@@ -14,4 +14,4 @@ Most investigations end with a conclusion which gives an answer to the formulate
 
 The documenting class relates an investigation to published articles, for instance, or to books or scientific reports about this investigation. For these documents, an instance of one of the subclasses of bibo:document is created which is then referenced by the object property isMentioned. See [documents](https://github.com/RDFBones/RDFBones-O/wiki/Documents) for further information.
 
-## Clarifying the notion of “investigation”, “study design” and “study design execution”
+### Clarifying the notion of “investigation”, “study design” and “study design execution”
