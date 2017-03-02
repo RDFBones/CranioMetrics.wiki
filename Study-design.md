@@ -1,3 +1,3 @@
 dummy
 
-[[/Graphs_FrCranMetr/StudyDesign.jpg]]
+[[/Graphs_FrCranMetr/StudyDesign2.jpg]]
