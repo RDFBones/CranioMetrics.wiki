@@ -7,7 +7,7 @@ Each FrCranMetr investigation has four sub-processes:
 * Drawing a conclusion
 * Documenting
 
-A FrCranMetr investigation always starts with the planning phase. In this phase, researchers agree to carry out a FrCranMetr investigation and specify a research plan based on the general study design for FrCranMetr. For further information see [Planning].
+A FrCranMetr investigation always starts with the planning phase. In this phase, researchers agree to carry out a FrCranMetr investigation on a human skull. They specify why this skull  research plan based on the general study design for FrCranMetr. For further information see [Planning].
 
 In the next step, the research plan is executed. Suitable material for the sample is selected and data are collected. For further information see [Study design execution].
 
