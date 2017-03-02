@@ -10,9 +10,9 @@ Each FrCranMetr investigation has four sub-processes:
 * Drawing a conclusion
 * Documenting
 
-A FrCranMetr investigation always starts with the planning phase. In this phase, researchers agree to carry out a FrCranMetr investigation on a human skull. They specify why this skull  research plan based on the general study design for FrCranMetr. For further information see [Planning].
+A FrCranMetr investigation always starts with the planning phase. In this phase, researchers agree to carry out a FrCranMetr investigation on a human skull. They specify why this skull  research plan based on the general study design for FrCranMetr. For further information see [investigation planning](https://github.com/RDFBones/CranioMetrics/wiki/Investigation-planning).
 
-In the next step, the research plan is executed. Suitable material for the sample is selected and data are collected. For further information see [Study design execution].
+In the next step, the research plan is executed. Suitable material for the sample is selected and data are collected. For further information see [investigation execution](https://github.com/RDFBones/CranioMetrics/wiki/Study-design-execution).
 
 Most investigations end with a conclusion which gives an answer to the formulated research question or refers to the tested hypothesis. But in case of FrCranMetr, there is no testable hypothesis and therefore no conclusion. A FrCranMetr investigation is carried out just to obtain skull measurements. Using these data sets for ancestry estimation with FORDISC, for instance, requires another extension. However, there is a class Conclusion.FrCranMetr since the RDFBones software assumes that every investigation has its conclusion. In this way, the GUI (graphical user interface) of the software can adapt generically to each extension. Thus, Conclusion.FrCranMetr is just a dummy-class.
 
