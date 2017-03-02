@@ -9,12 +9,10 @@ Each investigation has four sub-processes:
 
 [[/Graphs_FrCranMetr/GeneralStructure.jpg]]
 
-A FrCranMetr investigation always starts with the planning phase. In this phase, researchers agree to carry out a FrCranMetr investigation on a human skull. They specify why this skull  research plan based on the general study design for FrCranMetr. For further information see [investigation planning](https://github.com/RDFBones/CranioMetrics/wiki/Investigation-planning).
+A FrCranMetr investigation always starts with the planning phase. In this phase, researchers agree to carry out a FrCranMetr investigation on a human skull. They specify why this skull should be measured and how exactly the measurements are undertaken. For further information see [investigation planning](https://github.com/RDFBones/CranioMetrics/wiki/Investigation-planning).
 
-In the next step, the research plan is executed. Suitable material for the sample is selected and data are collected. For further information see [investigation execution](https://github.com/RDFBones/CranioMetrics/wiki/Study-design-execution).
+In the next step, the research plan is executed. First, the relevant skeletal material, i.e. a human skull, is screened to check which measurements are applicable. Afterwards, the assays, i.e. measurements, are carried out on the selected material. For further information see [investigation execution](https://github.com/RDFBones/CranioMetrics/wiki/Study-design-execution).
 
 Most investigations end with a conclusion which gives an answer to the formulated research question or refers to the tested hypothesis. But in case of FrCranMetr, there is no testable hypothesis and therefore no conclusion. A FrCranMetr investigation is carried out just to obtain skull measurements. Using these data sets for ancestry estimation with FORDISC, for instance, requires another extension. However, there is a class _Conclusion.FrCranMetr_ since the RDFBones software assumes that every investigation has its conclusion. In this way, the GUI (graphical user interface) of the software can adapt generically to each extension. Thus, _Conclusion.FrCranMetr_ is just a dummy-class.
 
 The documenting class relates an investigation to published articles, for instance, or to books or scientific reports about this investigation. For these documents, an instance of one of the subclasses of _bibo:document_ is created which is then referenced by the object property _isMentioned_. See [documents](https://github.com/RDFBones/RDFBones-O/wiki/Documents) for further information.
-
-### Clarifying the notion of “investigation”, “study design” and “study design execution”
