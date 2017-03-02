@@ -5,9 +5,9 @@ Carrying out measurements on human skulls is regarded as an [investigation](http
 
 Each FrCranMetr investigation has four sub-processes:
 
-* Investigation planning
-* Investigation execution (known as study design execution)
-* Drawing a conclusion
+* [Investigation planning](https://github.com/RDFBones/CranioMetrics/wiki/Investigation-Planning)
+* [Investigation execution](https://github.com/RDFBones/CranioMetrics/wiki/Study-design-execution) (known as study design execution)
+* [Drawing a conclusion](https://github.com/RDFBones/CranioMetrics/wiki/Conclusion)
 * Documenting
 
 A FrCranMetr investigation always starts with the planning phase. In this phase, researchers agree to carry out a FrCranMetr investigation on a human skull. They specify why this skull  research plan based on the general study design for FrCranMetr. For further information see [investigation planning](https://github.com/RDFBones/CranioMetrics/wiki/Investigation-planning).
