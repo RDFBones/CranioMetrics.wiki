@@ -1,4 +1,4 @@
-During the specimen collection process, the material on which the assays are performed afterwards is selected.
+During the specimen collection process, the material (on which the assays are performed afterwards) is selected.
 Since a FrCranMetr investigation represents the examination of a single human skull, the specimens which are selected during specimen collection must belong to the same skull.
 
 
