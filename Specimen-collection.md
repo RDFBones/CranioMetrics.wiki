@@ -6,7 +6,7 @@ Since a FrCranMetr investigation represents the examination of a single human sk
 
 ### Input
 The input of the specimen collection process is automatically given by the RDFBones software. For this purpose, the RDFBones software utilises the following elements of the ontology:
-+ The restrictions on the object property 'has specified input' determine which skeletal elements can be proposed by the software as potential specimen.
++ The restrictions on the object property 'has specified input' determine which skeletal elements can be proposed as potential specimen by the software.
 + The classes SkeletalMaterialRequirement and ValueSpecification specify that all only complete skeletal elements 
 Querying the ontology along this line, the software automatically pre-screens the skeletal inventories for potential specimen.
 
