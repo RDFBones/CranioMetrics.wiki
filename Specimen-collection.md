@@ -6,12 +6,16 @@ Since a FrCranMetr investigation represents the examination of a single human sk
 
 ### Input
 The input of the specimen collection process is automatically given by the RDFBones software. For this purpose, the RDFBones software utilises the following elements of the ontology:
-+ The restrictions on the object property 'has specified input' determine which skeletal elements can be proposed as potential specimen by the software.
-+ The classes SkeletalMaterialRequirement and ValueSpecification specify that all only complete skeletal elements 
-Querying the ontology along this line, the software automatically pre-screens the skeletal inventories for potential specimen.
++ The restrictions on the object property _'has specified input'_ determine which skeletal elements can be proposed as potential specimen by the software
++ The classes _SkeletalMaterialRequirement_ and _ValueSpecification_ determine that only complete skeletal elements, i. e. elements which possess the _Completeness2StatesLabel 'complete'_ (see [skeletal inventories](https://github.com/RDFBones/RDFBones-O/wiki/Skeletal-inventories)), are potential specimen
 
-In case of the measurement GOL, only complete ... are potential specimen. All instances within the range of the skeletal material specification which satisfy these criteria are automatically given as input.
-The restrictions on the 'has specified input' property and the skeletal material requirement ensure that the specimen collection process fulfils the corresponding specimen collection objective.
+Querying the ontology along these lines, the software automatically pre-screens the skeletal inventories for potential specimen.
+
+In case of the measurement GOL, only complete frontal and occipital bones are potential specimen. All instances within the range of the skeletal material specification which satisfy these criteria are automatically given as input.
+The restrictions on the _'has specified input'_ property and the skeletal material requirement ensure that the specimen collection process fulfils the corresponding specimen collection objective.
 
 ### Output
-On the other hand, the researcher defines the output of the specimen collection process by examining the suggested material and selecting only the material which is suitable. For the suitable material, instances of Specimen.GOL, for instance, are created.
+While the input of the specimen collection process is determined by the RDFBones software, the researcher determines the output of the specimen collection process by examining the suggested input. Only for the material that the researcher finds suitable, instances of _Specimen.GOL_, for instance, are created. The exact requirements for selecting specimens may be specified in the research plan (see [investigation planning](https://github.com/RDFBones/CranioMetrics/wiki/Investigation-planning)). 
+
+### Note on specimen collection in the latest version of the RDFBones software
+In the latest version of the RDFBones software, the specimen collection process is implicit. If you add a new assay to the study design execution you may select a skeletal element from a drop-down menu as input. The instances suggested in the drop-down menu are the potential specimen pre-screened by the software, but you add them directly as input of an assay - the relevant triples (for specimen collection process, specimen etc.) are generated in the background.
