@@ -9,10 +9,15 @@ According to the OBI ontology, a protocol is defined as follows:
 In case of FrCranMetr, table 3.3 from Burns 2007 is regarded as protocol since this table contains sufficient information for carrying out measurements on a given material: for 29 of 36 measurements, the relevant landmark points are given. Together with the other information summarized in the study design, researchers should be able to reliably reproduces the data collection process.
 
 ### Assay specifications
+In the OBI ontology, assays are understood as the smallest units of scientific analysis. Thus, cranial and mandibular measurements are assays. In fact, assays are part of the study design execution and not part of the study design. The study design just contains several instances of the class 'Investigation assay specification’.
+ 
 While the protocol contains information on what landmark points are used for a measurement, the assay specifications relate directly to the landmark point classes (in the OBO version of the FMA they are subclasses of "Anatomical point of skull"). In the example above, the Glabella and Opisthocranion are necessary for measuring the maximum cranial length (GOL). To the Glabella and Opisthocranion classes, the landmark definitions from Burns 2007 are added as descriptions so that FrCranMetr contains exact definitions of all landmarks used.
 
 Unfortunately, for some measurements no landmarks points are defined. For example, the angle of the mandible (MAN) or the mid-orbital width (MOW). In these cases, the assay specification does not relate to other classes and the researcher must perform the measurements according to their description alone.
 
+### Skeletal material specifications
+The skeletal material specifications define which skeletal elements, i. e. which bones, are suitable material for this type of investigation. In case of maximum cranial length (GOL), the Glabella and the Opisthocranion must be present to measure GOL. Since the Glabella is located on the frontal bone and the Opisthocranion on the occipital bone, the SkeletalMaterialRequirement.GOL determines that a set of (complete) frontal and occipital bones is required to measure maximum cranial length. See [specimen collection](https://github.com/RDFBones/CranioMetrics/wiki/Specimen-collection) for further information. 
+ 
 ### Specimen collection objectives
 
 ### Specification of generated data
