@@ -1,8 +1,7 @@
 During the specimen collection process, the material (on which the assays are performed afterwards) is selected.
-Since a FrCranMetr investigation represents the examination of a single human skull, the specimens which are selected during specimen collection must belong to the same skull.
+Since a FrCranMetr investigation represents the examination of a single human skull, the specimens which are selected during the specimen collection must belong to the same skull.
 
-
-
+[network graph]
 
 ### Input
 The input of the specimen collection process is automatically given by the RDFBones software. For this purpose, the RDFBones software utilises the following elements of the ontology:
@@ -15,7 +14,9 @@ In case of the measurement GOL, only complete frontal and occipital bones are po
 The restrictions on the _'has specified input'_ property and the skeletal material requirement ensure that the specimen collection process fulfils the corresponding specimen collection objective.
 
 ### Output
-While the input of the specimen collection process is determined by the RDFBones software, the researcher determines the output of the specimen collection process by examining the suggested input. Only for the material that the researcher finds suitable, instances of _Specimen.GOL_, for instance, are created. The exact requirements for selecting specimens may be specified in the research plan (see [investigation planning](https://github.com/RDFBones/CranioMetrics/wiki/Investigation-planning)). 
+While the input of the specimen collection process is determined by the RDFBones software, the researcher determines the output of the specimen collection process by examining the suggested input. Only for the material that the researcher finds suitable, instances of _Specimen.GOL_, for instance, are created. The exact requirements for selecting specimens may be specified in the research plan (see [investigation planning](https://github.com/RDFBones/CranioMetrics/wiki/Investigation-planning)).
+
+The researcher's expert judgement is required since the input of the specimen collection process is formulated on bone level. Consider the maximum cranial length (GOL): according to the restrictions on the 'has specified input' property, a set of frontal and occipital bones is required (this is what the software gives you). But if you have a complete frontal and a complete occipital bone, you cannot measure GOL since you do not know which position the bones once had within the skull. Hence, the researcher has to select material which really allows cranial measurements by hand. In fact, for GOL, you need a human skull with a complete frontal and occipital bone which is complete insofar as these bones are still in their original position.
 
 ### Note on specimen collection in the latest version of the RDFBones software
 In the latest version of the RDFBones software, the specimen collection process is implicit. If you add a new assay to the study design execution you may select a skeletal element from a drop-down menu as input. The instances suggested in the drop-down menu are the potential specimen pre-screened by the software, but you add them directly as input of an assay - the relevant triples (for specimen collection process, specimen etc.) are generated in the background.
