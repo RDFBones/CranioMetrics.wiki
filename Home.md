@@ -5,53 +5,9 @@ Since the set of measurements is congruent with [FORDISC](https://fac.utk.edu/fo
 
 Furthermore, FrCranMetr is enriched with detailed information on the landmarks used. In the [OBO-version of the FMA](http://www.obofoundry.org/ontology/fma.html), cranial and mandibular landmarks are subclasses of 'Anatomical points of skull'. These classes were integrated in FrCranMetr and the landmark definitions from Burns 2007 were added as descriptions to the relevant classes. Thus, FrCranMetr is more than just a spreadsheet for data entry: FrCranMetr documents the whole investigation process and thereby contributes to transparency and repeatability of anthropological investigations. 
 
-## Anthropological background
-FrCranMetr comprises the following 36 measurements (cf. Burns 2007, table 3.3), which are regarded as assays in the framework of RDFBones:
-
-### Cranial measurements:
-* GOL (maximum cranial length)
-* XCB (maximum cranial breadth)
-* ZYB (bizygomatic breadth)
-* BBH (maximum cranial height)
-* BNL (cranial base length)
-* BPL (basion-prosthion length)
-* MAB (maxillo-alveolar breadth)
-* MAL (maxillo-alveolar length)
-* AUB (biauricular breadth)
-* UFHT (upper facial height)
-* WFB (minimum frontal breadth)
-* UFBR (uppper facial breadth)
-* NLH (nasal height)
-* NLB (nasal breadth)
-* OBB (orbital breadth)
-* OBH (orbital height)
-* EKB (biorbital breadth)
-* DKB (interorbital breadth)
-* FRC (frontal chord)
-* PAC (parietal chord)
-* OCC (occipital chord)
-* FOL (foramen magnum length)
-* FOB (foramen magnum breadth)
-* MDH (mastoid length)
-* ASB (biasterion breadth)
-* ZMB (zygomaxillary breadth)
-* MOW (mid-orbital width)
-
-### Mandibular measurements:
-* GNI (chin heigth)
-* HMF (body height at mental foramen)
-* TMF (body thickness at mental foramen)
-* CDL (bicondylar breadth)
-* GOG (bigonial breadth)
-* WRB (minimum ramus breadth)
-* XRH (maximum ramus height)
-* MLN (mandible length)
-* MAN (mandible angle)
-
-The abbreviations for the mandibular measurements are taken from the [FORDISC help file](http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Help.pdf). Interestingly, in the [FORDISC help file](http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Help.pdf), ZMB is just listed as one of Howell's original measurements. However, it was included in FrCranMetr so that table 3.3 from Burns 2007 is fully represented.
-
 ## Wiki index
 The structure of the FrCranMetr ontology is based on the concept of RDFBones extensions first elaborated in the extension FrSexEst. Thus, this wiki is shorter than the [FrSexEst wiki](https://github.com/RDFBones/FrSexEst/wiki) and focuses more on the anthropological workflow. Readers interested in developing their own extension should rather have a look at the [FrSexEst wiki](https://github.com/RDFBones/FrSexEst/wiki) which discusses some technical as well as philosophical/ontological issues related to extension writing. This wiki covers the following topics:
+* [Anthropological background](https://github.com/RDFBones/CranioMetrics/wiki/Anthropological-background)
 * [General structure of FrCranMetr](https://github.com/RDFBones/CranioMetrics/wiki/General-structure-of-FrCranMetr)
 * [Investigation planning](https://github.com/RDFBones/CranioMetrics/wiki/Investigation-planning)
      - [Study design](https://github.com/RDFBones/CranioMetrics/wiki/Study-design)
