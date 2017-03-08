@@ -1,1 +1,43 @@
-bla
+FrCranMetr comprises the following 36 measurements (cf. Burns 2007, table 3.3), which are regarded as assays in the framework of RDFBones:
+
+### Cranial measurements:
+* GOL (maximum cranial length)
+* XCB (maximum cranial breadth)
+* ZYB (bizygomatic breadth)
+* BBH (maximum cranial height)
+* BNL (cranial base length)
+* BPL (basion-prosthion length)
+* MAB (maxillo-alveolar breadth)
+* MAL (maxillo-alveolar length)
+* AUB (biauricular breadth)
+* UFHT (upper facial height)
+* WFB (minimum frontal breadth)
+* UFBR (uppper facial breadth)
+* NLH (nasal height)
+* NLB (nasal breadth)
+* OBB (orbital breadth)
+* OBH (orbital height)
+* EKB (biorbital breadth)
+* DKB (interorbital breadth)
+* FRC (frontal chord)
+* PAC (parietal chord)
+* OCC (occipital chord)
+* FOL (foramen magnum length)
+* FOB (foramen magnum breadth)
+* MDH (mastoid length)
+* ASB (biasterion breadth)
+* ZMB (zygomaxillary breadth)
+* MOW (mid-orbital width)
+
+### Mandibular measurements:
+* GNI (chin heigth)
+* HMF (body height at mental foramen)
+* TMF (body thickness at mental foramen)
+* CDL (bicondylar breadth)
+* GOG (bigonial breadth)
+* WRB (minimum ramus breadth)
+* XRH (maximum ramus height)
+* MLN (mandible length)
+* MAN (mandible angle)
+
+The abbreviations for the mandibular measurements are taken from the [FORDISC help file](http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Help.pdf). Interestingly, in the [FORDISC help file](http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Help.pdf), ZMB is just listed as one of Howell's original measurements. However, it was included in FrCranMetr so that table 3.3 from Burns 2007 is fully represented.
