@@ -1,4 +1,4 @@
-FrCranMetr comprises the following 36 measurements (cf. Burns 2007, table 3.3), which are regarded as assays in the framework of RDFBones:
+FrCranMetr comprises the following 36 measurements (cf. Burns 2007, table 3.3), which are regarded as assays in the framework of RDFBones.
 
 ### Cranial measurements:
 * GOL (maximum cranial length)
