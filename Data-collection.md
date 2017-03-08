@@ -12,3 +12,5 @@ The assay specifications contain information on how the assays should be perform
 
 Both the assays and specimens of FrCranMetr are linked to _Craniometrics_, an instance of the class _'Evaluant role'_. Basically, the evaluant role defines the aim or purpose of an investigation. This purpose could be realized by another investigation as well. For example, another extension which uses different cranial measurements or just a subset of the measurements of FrCranMetr would also realize _Craniometrics_. Thus, the evaluant roles can be used to classify investigations by querying the ontology.
 
+The collected data are stored as SkullMeasurements, which are all subclasses of _'Scalar measurement datum'_. The value of the measurement itself is related to the intance of SkullMeasurement via the data property 'has value'. The value should be given in millimeter and not in centimeter since the value is of the type xsd:NonNegativeInteger. For example, xsd:NonNegativeInteger accepts "145" but not "14.5" and neither "145 mm" nor "14.5 cm".
+
