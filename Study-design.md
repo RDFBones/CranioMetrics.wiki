@@ -16,7 +16,7 @@ While the protocol contains information on what landmark points are used for a m
 Unfortunately, for some measurements no landmarks points are defined. For example, the angle of the mandible (MAN) or the mid-orbital width (MOW). In these cases, the assay specification does not relate to other classes and the researcher must perform the measurements according to their description alone.
 
 ### Specimen collection objectives
-In general, a specimen collection objective just advises to obtain material which is a potential input for the respective assay, i. e. a potential specimen. Thus, it does not define a specific specimen collection procedure. On the contrary, there may be several different specimen collection procedures which may satisfy the same specimen collection objective.
+In general, a specimen collection objective just advises the researcher to obtain material which is a potential input for the respective assay, i. e. a potential specimen. Thus, it does not define a specific specimen collection procedure. On the contrary, there may be several different specimen collection procedures which may satisfy the same specimen collection objective.
 
 But what exactly is a "potential specimen"? In case of maximum cranial length (GOL), the Glabella and the Opisthocranion must be present to measure GOL. Since the Glabella is located on the frontal bone and the Opisthocranion on the occipital bone, a set of frontal and occipital bones is required to measure maximum cranial length. Thus, the input of the SpecimenCollectionProcess.FrCranMetr.GOL is restricted to frontal and parietal bones. In this way, the specimen collection process defined in the FrCranMetr ontology fulfills the corresponding specimen collection objective.
 
