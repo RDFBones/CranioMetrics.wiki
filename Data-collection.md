@@ -1,4 +1,4 @@
-During the data collection phase, measurements are performed on the material that the researcher had selected before and the measurements are stored as scalar measurement data of the type _SkullMeasurement_. Although FrCranMetr comprises 36 different cranial and mandibular measurements, not all of them must be performed during an investigation - the completeness or taphonomic state of a skull may impede some measurments.
+During the data collection phase, measurements are performed on the material that the researcher had selected before and the measurements are stored as scalar measurement data of the type _SkullMeasurement_. Although FrCranMetr comprises 36 different cranial and mandibular measurements, not all of them must be performed during an investigation - the completeness or taphonomic state of a skull may impede some measurements.
 
 [[/Graphs_FrCranMetr/StudDesExe.jpg]]
 
